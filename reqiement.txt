@@ -1,0 +1,6 @@
+
+Flask
+mediapipe
+Pillow
+requests
+numpy
