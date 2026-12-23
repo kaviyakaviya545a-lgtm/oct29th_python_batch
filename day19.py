@@ -10,6 +10,11 @@
 # print('secure connection has been closed to the bank server')    
 
 
-print('execution started normally')
-lst=[10,20,0,40,50]
-d={1:'c',2:'java',3:'python'}
+class accountholder:
+    def __init__(self):
+     self.bal=10000
+ah=accountholder()
+print(ah.bal)
+ah.bal=-20000
+print(ah.bal)
+    
